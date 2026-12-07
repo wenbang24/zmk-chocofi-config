@@ -106,47 +106,12 @@ layers:
   - $$mdi:play-pause$$
   - $$mdi:skip-forward$$
   - ''
-  - {t: game, h: '$$mdi:toggle-switch$$'}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  game:
-  - '1'
-  - '2'
-  - '3'
-  - '4'
-  - '5'
-  - Q
-  - W
-  - E
-  - R
-  - T
-  - '6'
-  - '7'
-  - W
-  - '8'
-  - '9'
-  - Z
-  - X
-  - C
-  - V
-  - B
-  - $$mdi:apple-keyboard-shift$$
-  - A
-  - S
-  - D
-  - F
-  - G
-  - N
-  - M
   - '&btclr_hold 0 0'
-  - {t: game, h: '$$mdi:toggle-switch$$'}
-  - Esc
-  - $$mdi:keyboard-space$$
-  - E
-  - $$mdi:keyboard-tab$$
-  - F3
-  - F5
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  game: ['1', '2', '3', '4', '5', Y, U, I, O, P, '6', '7', W, '8', '9', Z, X, C, V, B, '$$mdi:apple-keyboard-shift$$', A, S, D, F, N, M, Q, G, H, Esc, '$$mdi:keyboard-space$$',
+    E, '$$mdi:keyboard-tab$$', F3, F5]
