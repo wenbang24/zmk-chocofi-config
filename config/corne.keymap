@@ -93,12 +93,19 @@ ZMK_BEHAVIOR(ld, hold_tap,
       layers = <BASE>;
       require-prior-idle-ms = <50>;
     };
-    combo_gm {
+    combo_gm1 {
       timeout-ms = <50>;
       key-positions = <9 19 29>;
       bindings = <&tog GM>;
-      layers = <BASE GM>;
+      layers = <BASE>;
       require-prior-idle-ms = <50>;
+    };
+    combo_gm2 {
+      timeout-ms = <50>;
+      key-positions = <0 10 20>;
+      bindings = <&tog GM>;
+      layers = <GM>;
+      require-prior-idle-ms = <10>;
     };
   };
 };
